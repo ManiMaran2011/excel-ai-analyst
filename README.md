@@ -1,6 +1,6 @@
 # Excel AI Analyst
 
-An AI-powered web application that lets you talk to your spreadsheets, clean messy data automatically, and get instant insights — no coding or formulas required.
+An AI-powered web application that let's you talk to your spreadsheets, clean messy data automatically, and get instant insights — no coding or formulas required.
 
 ## What it does
 
