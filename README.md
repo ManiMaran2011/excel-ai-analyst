@@ -6,7 +6,7 @@ An AI-powered web application that lets you talk to your spreadsheets, clean mes
 
 **Chat with your data** — Ask questions in plain English like "show me top 10 customers by revenue" and get instant results with auto-generated charts. Multi-turn memory means it remembers context across questions.
 
-**AI data cleaning** — Upload a messy file and the AI scans for duplicates, missing values, inconsistent formats, and whitespace issues. Shows a before/after diff so you can accept or reject individual changes before downloading the cleaned file.
+**AI data cleaning** — Upload any messy file and the AI scans for duplicates, missing values, inconsistent formats, and whitespace issues. Shows a before/after diff so you can accept or reject individual changes before downloading the cleaned file.
 
 **Insight generator** — One click scans your entire dataset and surfaces trends, anomalies, and statistical patterns with real numbers from your data.
 
